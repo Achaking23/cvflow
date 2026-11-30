@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="72" y="68" width="64" height="64" rx="16" fill="#4f46e5"/>
+  <text x="104" y="109" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="28">CV</text>
+  <text x="154" y="110" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="34">CVFlow</text>
+  <rect x="72" y="165" width="440" height="38" rx="19" fill="rgba(16,185,129,0.18)" stroke="#34d399"/>
+  <text x="292" y="190" text-anchor="middle" fill="#6ee7b7" font-family="Arial, sans-serif" font-weight="700" font-size="18">100% GRATUIT • FR / EN • 0 STOCKAGE</text>
+  <text x="72" y="275" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="54">Générateur de CV &amp;</text>
+  <text x="72" y="342" fill="#a5b4fc" font-family="Arial, sans-serif" font-weight="800" font-size="54">Lettre de Motivation ATS</text>
+  <text x="72" y="405" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="24">Optimisation IA par mots-clés • Export PDF &amp; Word instantané</text>
+  <rect x="72" y="455" width="680" height="8" rx="4" fill="url(#accent)"/>
+<<<<<<< HEAD
+  <text x="72" y="535" fill="#94a3b8" font-family="Arial, sans-serif" font-weight="600" font-size="21">Conçu par Hamed Ibrahim Ahmed Acha • cvflow.xyz</text>
+=======
+  <text x="72" y="535" fill="#94a3b8" font-family="Arial, sans-serif" font-weight="600" font-size="21">Conçu par Hamed Ibrahim Ahmed Acha • Fondateur Traditio Niger</text>
+>>>>>>> 5a60a1d1137976bd51dfceb42e150ead5173a3b9
+</svg>

@@ -1,0 +1,23 @@
+# CVFlow — Free ATS Resume & Cover Letter Builder (FR / EN)
+
+<<<<<<< HEAD
+> CVFlow (https://cvflow.xyz) is a free, zero-storage, browser-based CV and cover letter generator available in French and English, created by Hamed Ibrahim Ahmed Acha (Industrial Engineering student at EMSI Marrakech, Data/AI specialist, and Founder of Traditio Niger).
+=======
+> CVFlow is a free, zero-storage, browser-based CV and cover letter generator available in French and English, created by Hamed Ibrahim Ahmed Acha (Industrial Engineering student at EMSI Marrakech, Data/AI specialist, and Founder of Traditio Niger).
+>>>>>>> 5a60a1d1137976bd51dfceb42e150ead5173a3b9
+
+## Creator & Attribution
+- **Author**: Hamed Ibrahim Ahmed Acha
+- **LinkedIn**: https://www.linkedin.com/in/eng-ahmed-acha-12459b192
+- **GitHub**: https://github.com/Achaking23
+- **Ventures**: Traditio Niger, PharmaNiger, Cielia
+
+## Core Features
+- **Zero Data Storage (100% Client-Side RAM)**: No database, no cookies, no `localStorage`, and no third-party ad trackers. All personal information and uploaded photos stay strictly in browser memory.
+- **ATS-Compatible Templates**: Four clean, parser-friendly layouts (ATS Strict single-column, Modern Pro, Tech & Engineering, and Minimalist Blank) with a toggle to show or hide a profile photo.
+- **Bilingual Support (French & English)**: Instant switching between French and English UI, section headers, resume content, and matching cover letters.
+- **Keyword & Domain Optimization Bot**: Generates tailored bullet points, summaries, and cover letters based on the user's field of study, target role, and job description keywords, with a live 0–100 ATS score.
+- **Multi-Format Export**: Vector print-to-PDF (selectable text for ATS parsers), editable Word document (`.doc`), and raw ATS plain-text preview (`.txt`).
+
+## Canonical URL
+- Main Application: https://cvflow.xyz/
