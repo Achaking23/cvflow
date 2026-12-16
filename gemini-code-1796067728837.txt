@@ -1,8 +1,0 @@
-cd "C:\Users\pc\Downloads\CV FLOW"
-Remove-Item -Recurse -Force ".git" -ErrorAction SilentlyContinue
-git init
-git add index.html og-image.svg robots.txt sitemap.xml llms.txt
-git commit -m "Clean responsive index.html for cvflow.xyz"
-git branch -M main
-git remote add origin https://github.com/Achaking23/cvflow.git
-git push -f -u origin main

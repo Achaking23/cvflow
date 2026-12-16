@@ -10,19 +10,19 @@
   <meta name="author" content="Hamed Ibrahim Ahmed Acha" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='28'%3ECV%3C/text%3E%3C/svg%3E" />
 
-  <!-- Remplacez https://cvflow.pages.dev/ par votre URL définitive après déploiement -->
-  <link rel="canonical" href="https://cvflow.pages.dev/" />
-  <link rel="alternate" hreflang="fr" href="https://cvflow.pages.dev/" />
-  <link rel="alternate" hreflang="en" href="https://cvflow.pages.dev/" />
-  <link rel="alternate" hreflang="x-default" href="https://cvflow.pages.dev/" />
+  <!-- Remplacez https://cvflow.xyz/ par votre URL définitive après déploiement -->
+  <link rel="canonical" href="https://cvflow.xyz/" />
+  <link rel="alternate" hreflang="fr" href="https://cvflow.xyz/" />
+  <link rel="alternate" hreflang="en" href="https://cvflow.xyz/" />
+  <link rel="alternate" hreflang="x-default" href="https://cvflow.xyz/" />
 
   <!-- Open Graph (LinkedIn, Facebook, WhatsApp) -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CVFlow" />
   <meta property="og:title" content="CVFlow — Générateur de CV &amp; Lettre de Motivation ATS Gratuit (FR/EN)" />
   <meta property="og:description" content="Générez un CV optimisé ATS et une lettre de motivation en 2 minutes. Export PDF &amp; Word gratuit, zéro inscription, zéro stockage. Créé par Hamed Ibrahim Ahmed Acha." />
-  <meta property="og:url" content="https://cvflow.pages.dev/" />
-  <meta property="og:image" content="https://cvflow.pages.dev/og-image.svg" />
+  <meta property="og:url" content="https://cvflow.xyz/" />
+  <meta property="og:image" content="https://cvflow.xyz/og-image.png" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:locale:alternate" content="en_US" />
 
@@ -30,7 +30,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CVFlow — Générateur de CV &amp; Lettre de Motivation ATS Gratuit" />
   <meta name="twitter:description" content="Modèles ATS FR/EN, bot d'optimisation par mots-clés, export PDF &amp; Word instantané. 100 % gratuit et sans base de données." />
-  <meta name="twitter:image" content="https://cvflow.pages.dev/og-image.svg" />
+  <meta name="twitter:image" content="https://cvflow.xyz/og-image.png" />
 
   <!-- Structured Data JSON-LD for Google Rich Results & AI Search Engines (GEO) -->
   <script type="application/ld+json">
@@ -40,7 +40,7 @@
       {
         "@type": "WebApplication",
         "name": "CVFlow",
-        "url": "https://cvflow.pages.dev/",
+        "url": "https://cvflow.xyz/",
         "description": "Générateur en ligne gratuit de CV et de lettres de motivation compatibles ATS en français et en anglais, avec assistant d'optimisation par mots-clés, modèles avec ou sans photo, export PDF et Word, et confidentialité totale sans stockage serveur.",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web",
@@ -1867,9 +1867,9 @@ Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distin
         btn.textContent = lang === 'fr' ? '⏳ Génération IA en cours...' : '⏳ Generating with AI...';
         try {
           const prompt = `Generate concise ATS-optimized resume content in ${lang === 'fr' ? 'French' : 'English'} for role "${roleInput}" in domain "${domain}" incorporating keywords: ${kwRaw}. Return strict JSON with keys: "summary", "skills", "bullets" (3 lines separated by \\n), "coverLetter" (3 paragraphs).`;
-          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`, {
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent`, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
             body: JSON.stringify({
               contents: [{ parts: [{ text: prompt }] }],
               generationConfig: { responseMimeType: 'application/json' }

@@ -20,8 +20,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-<<<<<<< HEAD
-=======
-# Remplacez par votre domaine final
->>>>>>> 5a60a1d1137976bd51dfceb42e150ead5173a3b9
 Sitemap: https://cvflow.xyz/sitemap.xml
