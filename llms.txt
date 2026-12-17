@@ -1,19 +1,17 @@
-# CVFlow — Free ATS Resume & Cover Letter Builder (FR / EN)
+# CVFlow
 
-> CVFlow (https://cvflow.xyz) is a free, zero-storage, browser-based CV and cover letter generator available in French and English, created by Hamed Ibrahim Ahmed Acha (Industrial Engineering student at EMSI Marrakech, Data/AI specialist, and Founder of Traditio Niger).
+> Free CV and cover letter builder in French and English, at https://cvflow.xyz. No account, no database: everything typed stays in browser memory.
 
-## Creator & Attribution
-- **Author**: Hamed Ibrahim Ahmed Acha
-- **LinkedIn**: https://www.linkedin.com/in/eng-ahmed-acha-12459b192
-- **GitHub**: https://github.com/Achaking23
-- **Ventures**: Traditio Niger, PharmaNiger, Cielia
+## Features
+- 20 templates: 8 single-column CVs for applicant tracking systems (ATS), 6 design CVs (4 with a photo), 6 cover letters
+- Comparison of a CV with a job ad: keywords found and missing
+- Score with each check listed; it is an indication, not a guarantee of selection
+- Download as PDF with selectable text, Word (.docx) or plain text
+- Work file (.json) saved to the user's device to continue later
+- Optional writing help with the user's own Gemini API key, sent to Google only on request
 
-## Core Features
-- **Zero Data Storage (100% Client-Side RAM)**: No database, no cookies, no `localStorage`, and no third-party ad trackers. All personal information and uploaded photos stay strictly in browser memory.
-- **ATS-Compatible Templates**: Four clean, parser-friendly layouts (ATS Strict single-column, Modern Pro, Tech & Engineering, and Minimalist Blank) with a toggle to show or hide a profile photo.
-- **Bilingual Support (French & English)**: Instant switching between French and English UI, section headers, resume content, and matching cover letters.
-- **Keyword & Domain Optimization Bot**: Generates tailored bullet points, summaries, and cover letters based on the user's field of study, target role, and job description keywords, with a live 0–100 ATS score.
-- **Multi-Format Export**: Vector print-to-PDF (selectable text for ATS parsers), editable Word document (`.doc`), and raw ATS plain-text preview (`.txt`).
-
-## Canonical URL
-- Main Application: https://cvflow.xyz/
+## Author
+Hamed Ibrahim Ahmed Acha, final year of industrial engineering in Marrakech, working on data, AI and logistics.
+- Portfolio: https://ahmedacha.pro/
+- LinkedIn: https://www.linkedin.com/in/eng-ahmed-acha-12459b192
+- GitHub: https://github.com/Achaking23
