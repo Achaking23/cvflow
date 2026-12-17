@@ -29,12 +29,19 @@ python3 -m http.server 4400
 
 Puis ouvrez http://localhost:4400.
 
-## Publier sur Cloudflare Pages
+## Publier
 
-Depuis ce dossier :
+Le projet Cloudflare Pages `cvflow` a été créé par envoi direct : Cloudflare ne permet pas de le relier à GitHub après coup. Un push ici ne déploie donc rien par lui-même.
 
-```
-npx wrangler pages deploy . --project-name=cvflow
-```
+Deux façons de mettre le site en ligne :
+
+1. **Tableau de bord** : Workers & Pages → `cvflow` → *Create deployment* → Production → déposer le dossier ou une archive .zip de ces fichiers.
+2. **Ligne de commande** : `npx wrangler pages deploy . --project-name=cvflow` (demande `npx wrangler login` la première fois).
+
+Pour que chaque push déploie tout seul, ajoutez les secrets `CLOUDFLARE_API_TOKEN` (permission *Cloudflare Pages : Edit*) et `CLOUDFLARE_ACCOUNT_ID` dans Settings → Secrets → Actions : le workflow `.github/workflows/deploy.yml` s'en charge ensuite.
+
+## Domaine
+
+`cvflow.xyz` et `www.cvflow.xyz` pointent vers le projet Pages. Une règle de redirection Cloudflare envoie `www` vers le domaine sans www en 301, pour que Google n'indexe qu'une seule adresse. Le sitemap est déclaré dans `robots.txt` et soumis dans la Search Console.
 
 Ne mettez jamais de clé d'API dans ce dépôt. La clé Gemini, facultative, est saisie par chaque visiteur et n'est pas conservée.
